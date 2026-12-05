@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { Phone, MessageCircle, ArrowRight, ZoomIn, Info } from 'lucide-react';
 import { useCatalog } from '../context/CatalogContext';
@@ -15,6 +15,11 @@ export function ProductDetailPage() {
   const { sectors } = useCatalog();
   const [activePhotoIdx, setActivePhotoIdx] = useState(0);
   const [lightboxOpen, setLightboxOpen] = useState(false);
+
+  useEffect(() => {
+    setActivePhotoIdx(0);
+    setLightboxOpen(false);
+  }, [sectorSlug, subcategorySlug, productSlug]);
 
   const found = findProduct(sectors, sectorSlug, subcategorySlug, productSlug);
 

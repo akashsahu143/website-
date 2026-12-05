@@ -501,7 +501,7 @@ const agricultureSubcategories = buildSubcategories(
         Rotavators: '/images/products/agriculture/rotavator.jpg',
         Cultivators: '/src/assets/images/agri_cultivator_single_1796441224809.jpg',
         'Power Weeders': '/images/products/agriculture/sprayer-weeder.jpg',
-        'Brush Cutters': '/images/products/agriculture/sprayer-weeder.jpg',
+        'Brush Cutters': '/src/assets/images/agri_brush_cutter_single_1796448123049.jpg',
       },
     },
     {
@@ -511,7 +511,7 @@ const agricultureSubcategories = buildSubcategories(
       image: '/images/products/agriculture/farm-implements.jpg',
       products: ['Ploughs', 'Harrows', 'Seed Drills', 'Ridgers', 'Spades', 'Hoes', 'Sickles'],
       productImages: {
-        Ploughs: '/images/products/agriculture/farm-implements.jpg',
+        Ploughs: '/src/assets/images/agri_plough_single_1796448445116.jpg',
         Harrows: '/images/products/agriculture/rotavator.jpg',
         'Seed Drills': '/images/products/agriculture/seed-drill.jpg',
         Ridgers: '/images/products/agriculture/farm-implements.jpg',
